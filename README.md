@@ -17,10 +17,13 @@ ferramenta-ia/
 │   ├── identidade.md
 │   ├── temas-tier.md          # pool S + backlog A
 │   └── calendario-semanal.md  # semana atual (7 dias)
+├── canal/roteiros/            # roteiros em markdown
 ├── trends/                    # histórico das pesquisas
 ├── AGENTS.md
 └── README.md
 ```
+
+`producao/`, `narracoes/` e os áudios ficam só na máquina. O `.gitignore` deixa de fora o que não é a ferramenta.
 
 ## Frase pronta
 

@@ -1,0 +1,20 @@
+# Produção local: clipes, frames, vídeo final e narração.
+# A ferramenta (skills, agents, canal, trends) entra no repositório.
+producao/
+narracoes/
+
+# Áudio e vídeo de trabalho
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.mov
+*.ogv
+*.webm
+canal/roteiros/*.mp3
+fundo-musical.mp3
+
+# Sistema
+Thumbs.db
+Desktop.ini
+.DS_Store
