@@ -1,0 +1,15 @@
+{
+  "leitura_1": {
+    "a": "troca de assunto (alta); tamanho repetido e frase óbvia sobre mamar; final relistava tudo",
+    "b": "troca de assunto em 'filho único' (alta); embrião pausado sem explicação",
+    "c": "frase morna sobre o leite; final em lista",
+    "fontes": "reprovados os três: patas da frente, meses na teta, irmão que mama e os três juntos tinham uma fonte só"
+  },
+  "correcao": "1 rodada; segundas fontes na pauta",
+  "leitura_2": {
+    "a": { "ponto_de_saida": "depois da teta: a história parece encerrada", "gravidade": "media" },
+    "b": { "ponto_de_saida": "'pode não ser o primeiro a fazer esse caminho': ponte fraca", "gravidade": "media" },
+    "c": { "ponto_de_saida": "irmão mais velho: fecha a dúvida do leite sem abrir outra", "gravidade": "baixa" }
+  },
+  "verificador": "a, b e c passam"
+}

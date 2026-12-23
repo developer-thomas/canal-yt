@@ -1,0 +1,12 @@
+{
+  "voz_id": "NOpBlnGInO9m6vDvFkFC",
+  "voz_nome": "Spuds Oxley - Grandpa",
+  "modelo": "eleven_v4",
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+  },
+  "pronuncia": {
+    "Segue o Fatonauta": "Ségue o Fatonauta"
+  }
+}

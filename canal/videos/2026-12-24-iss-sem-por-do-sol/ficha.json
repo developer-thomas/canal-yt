@@ -1,0 +1,37 @@
+{
+  "id": "",
+  "titulo": "A noite da Estação Espacial começa a encolher",
+  "publicado": "",
+  "sistema": "novo",
+  "hipotese": "Um texto de um assunto só, que termina numa imagem, terá porcentagem assistida acima da mediana dos vídeos antigos (65,8%).",
+  "exploratorio": false,
+  "tema": {
+    "nicho": "espaço",
+    "objeto_ao_alcance": "o pôr do sol visto da janela",
+    "crenca_comum": "lá são sempre 16 noites por dia",
+    "ja_feito_em_portugues": "não apareceu na busca de 22/12; conferir no YouTube"
+  },
+  "estrutura": "10. Contra o relógio",
+  "abertura": "situacao",
+  "final": "informacao_forte",
+  "palavras": 103,
+  "duracao_s": 42.8,
+  "edicao": {
+    "planos": 9,
+    "planos_gerados": 4,
+    "primeiro_corte_s": 1.6,
+    "volume_lufs": -14.9
+  },
+  "voz": {
+    "nome": "Spuds Oxley - Grandpa",
+    "modelo": "eleven_v4",
+    "entonacao": false
+  },
+  "nota_do_usuario": null,
+  "chamada_final": true,
+  "logo_no_final": true,
+  "musica": {
+    "origem": "Manus (Lyria)",
+    "db_abaixo_da_voz": 18
+  }
+}

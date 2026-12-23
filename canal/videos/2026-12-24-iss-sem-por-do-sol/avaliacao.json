@@ -1,0 +1,63 @@
+{
+  "observacao": "O crítico só aponta defeitos. Não dá nota e não escolhe. Os ajustes finais (a3, b3, c3) não tiveram nova leitura.",
+  "a": [
+    {
+      "rodada": 1,
+      "ponto_de_saida": "frase do sono",
+      "defeitos": [
+        "sono desvia",
+        "\"era nessa sombra que esfriava\" é exagero",
+        "não dá para ver a sombra entre painéis"
+      ]
+    },
+    {
+      "rodada": 2,
+      "ponto_de_saida": "\"O da frente pega luz em cheio\"",
+      "defeitos": [
+        "calor não retomado",
+        "óbvio"
+      ]
+    }
+  ],
+  "b": [
+    {
+      "rodada": 1,
+      "ponto_de_saida": "frase do sono",
+      "defeitos": [
+        "sono desvia",
+        "calor sem ligação"
+      ]
+    },
+    {
+      "rodada": 2,
+      "ponto_de_saida": "\"Era para sobrar\"",
+      "defeitos": [
+        "repetição",
+        "\"o tempo todo\" contradiz a frase seguinte"
+      ]
+    }
+  ],
+  "c": [
+    {
+      "rodada": 1,
+      "ponto_de_saida": "frase do sono",
+      "defeitos": [
+        "sono interrompe a contagem",
+        "órbita difícil de ver",
+        "previsão confusa"
+      ]
+    },
+    {
+      "rodada": 2,
+      "ponto_de_saida": "\"seis dias com uma noite só\"",
+      "defeitos": [
+        "não dizia se era uma por dia"
+      ]
+    }
+  ],
+  "verificador": {
+    "a2": "passa",
+    "b2": "passa com a troca feita em b3",
+    "c2": "passa"
+  }
+}

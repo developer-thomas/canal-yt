@@ -1,0 +1,36 @@
+{
+  "id": "",
+  "titulo": "A marinha da Suécia recusou uma floresta feita pra ela",
+  "publicado": "",
+  "sistema": "novo",
+  "hipotese": "Contar a recusa já na primeira frase terá porcentagem assistida acima da mediana dos vídeos antigos (65,8%).",
+  "exploratorio": false,
+  "tema": {
+    "nicho": "história",
+    "objeto_ao_alcance": "uma árvore plantada para o neto",
+    "crenca_comum": "plano de governo dura quatro anos",
+    "ja_feito_em_portugues": "não apareceu na busca; conferir no YouTube"
+  },
+  "estrutura": "2. Segunda camada",
+  "abertura": "afirmacao",
+  "final": "informacao_forte",
+  "palavras": 107,
+  "duracao_s": 47.7,
+  "edicao": {
+    "planos": 12,
+    "planos_gerados": 2,
+    "primeiro_corte_s": 2.3,
+    "volume_lufs": -14.8
+  },
+  "voz": {
+    "nome": "Spuds Oxley - Grandpa",
+    "modelo": "eleven_v4"
+  },
+  "nota_do_usuario": null,
+  "chamada_final": true,
+  "logo_no_final": true,
+  "musica": {
+    "origem": "Manus (Lyria)",
+    "db_abaixo_da_voz": 18
+  }
+}

@@ -1,7 +1,7 @@
 # Temas — Fatonauta
 
-**Modo editorial:** só **Tier S** entra no plano da semana.  
-A cada 7 dias: rodar a skill `fatonauta-tendencias` → gerar 7 Shorts Tier S.
+**Modo editorial:** só **Tier S com ficha aprovada** (`fatonauta-pauta`) entra no plano da semana.  
+A cada 7 dias: rodar a skill `fatonauta-tendencias` → pelo menos 3 Shorts.
 
 Tier A = backlog (não agenda automaticamente).
 
@@ -35,7 +35,7 @@ Só entra na semana se a skill **promover a S** com evidência forte naquela rod
 
 ## Regras
 
-1. Semana = **7× Tier S** (1 Short/dia).
+1. Semana = **pelo menos 3 Shorts**, cada um com ficha aprovada.
 2. Alternar nichos na semana.
 3. Não repetir o mesmo ângulo da semana imediatamente anterior.
 4. Fact-check ≥2 fontes antes do roteiro final (história = obrigatório).

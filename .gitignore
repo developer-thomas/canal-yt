@@ -3,6 +3,9 @@
 producao/
 narracoes/
 
+# Chaves de acesso
+.env
+
 # √Åudio e v√≠deo de trabalho
 *.mp3
 *.mp4
@@ -18,3 +21,6 @@ fundo-musical.mp3
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Modelo de transcriÁ„o (baixado, ~140 MB)
+ferramentas/modelos/

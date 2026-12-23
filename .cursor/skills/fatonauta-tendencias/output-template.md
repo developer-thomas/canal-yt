@@ -1,41 +1,36 @@
-# Template de saída — trends/YYYY-MM-DD-tendencias.md
+# Template de saída — trends/AAAA-MM-DD-tendencias.md
 
 ```markdown
-# Tendências Fatonauta — YYYY-MM-DD
-
-**Ciclo:** semana YYYY-MM-DD → YYYY-MM-DD  
-**Modo:** somente Tier S
+# Tendências Fatonauta — AAAA-MM-DD
 
 ## Resumo
 [2–3 frases]
 
-## Candidatos Tier S (evidência)
+## Vídeos fora da curva
 
-| # | Tema | Evidência | Fonte | Ângulo Fatonauta |
-|---|------|-----------|-------|------------------|
-| 1 | | | | |
+| Tema | Vídeo (link) | Canal | Views | Mediana do canal | Quantas vezes | Janela ou ângulo |
+|------|--------------|-------|-------|------------------|---------------|------------------|
+| | | | | | | |
 
-## Subiram para S nesta rodada (ex-A ou novos)
-- … (ou “nenhum”)
+Mediana calculada com … Shorts, entre … e …. Sem dado = “sem medida”.
 
-## Descartados / ficam no backlog A
-- …
+## Fichas
 
-## Plano 7 dias (Tier S)
+| Tema | Veredito | Motivo em uma linha | Pauta |
+|------|----------|---------------------|-------|
+| | aprovado / trocar o recorte / volta para a lista | | caminho |
 
-| Dia | Data | Título | Tema | Nicho | Fact-check |
-|-----|------|--------|------|-------|------------|
-| 1 | YYYY-MM-DD | | | | ok / validar |
-| 2 | | | | | |
-| 3 | | | | | |
-| 4 | | | | | |
-| 5 | | | | | |
-| 6 | | | | | |
-| 7 | | | | | |
+## Semana
 
-## Padrões de título observados
-- …
+| Data | Título provisório | Tema | Nicho | Estruturas que cabem | Exploratório |
+|------|-------------------|------|-------|----------------------|--------------|
+| | | | | | sim / não |
 
-## Notas
+**Reserva:** …
+
+## Propostas para temas-tier.md
+- … (só grava com confirmação)
+
+## O que não deu para verificar
 - …
 ```

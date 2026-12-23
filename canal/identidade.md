@@ -8,26 +8,28 @@ Canal faceless de fatos que parecem mentira, mas a ciência (e a história) comp
 
 | Tipo | Duração | Papel |
 |------|---------|--------|
-| Short | 35–60s | Crescimento diário / algoritmo |
+| Short | 25–60s, conforme o fato | Crescimento. Pelo menos 3 por semana |
 | Longo | 8–12 min | Autoridade (expandir Shorts que performaram) |
 
 - Sem aparecer na câmera
-- Narração em português (BR)
-- Visual: animação/stock/3D simples + texto na tela
+- Narração em português (BR). Como o canal fala: [voz.md](voz.md)
+- Visual: imagem real, stock livre ou geração. A legenda é colocada pelo usuário, fora da ferramenta
 - Tom: curioso, claro, sem clickbait vazio; fact-check obrigatório
+- O fato termina na informação mais forte. Se o vídeo não chega a 1 minuto, depois vem a chamada “Segue o Fatonauta. Amanhã, outro fato que parece mentira”, com a logo ([logo.png](logo.png)) na tela
 
 ## Público
 
-Pessoas que assistem Você Sabia? / curiosidades, mas querem gancho rápido estilo Zack D. Films / UltraMinds em PT-BR.
+Pessoas que assistem Você Sabia? / curiosidades, mas querem gancho rápido estilo Zack D. Films em PT-BR.
 
 ## Hashtags base
 
 `#fatos #ciencia #espaco #curiosidades #shorts #voceSabia #astronomia #historia`
 
-## Fórmulas de título que priorizar
+## Título
 
-1. **Negação** — “nunca / sem / não” (maior velocidade no nicho)
-2. **Afirmação surpresa** — o fato já é o gancho
-3. **Pergunta** — “Por que / Como / E se…”
-4. **Número** — quando o número é o surreal (ex.: 16 sóis)
-5. **História com personagem** — “O [pessoa] que [feito improvável]”
+Nenhuma fórmula de título se destacou na medição de 3.669 Shorts. O que vale:
+
+1. Dizer o fato concreto. “Ele colocava neve na boca antes do tiro” é melhor que “O detalhe que revelava a posição dos soldados”.
+2. Não entregar a resposta que o vídeo guarda.
+3. Não prometer o que a fala não cumpre.
+4. Variar a forma: negação, afirmação, pergunta, número ou personagem. Não repetir a do vídeo anterior.

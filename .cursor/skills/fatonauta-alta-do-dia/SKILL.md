@@ -75,6 +75,10 @@ Anotar a pergunta que as pessoas digitam, em PT-BR quando a fonte for BR, senão
 
 Não inventar número. Sem métrica → “mencionado, sem número”.
 
+View absoluta não prova que o tema é bom: canal grande faz milhões com vídeo comum. Quando der para ver a página do canal, comparar com o que ele costuma fazer e anotar “acima do normal do canal” ou “normal para o canal”. Se não der, escrever “sem comparação”.
+
+Estar em alta não aprova o tema. Quem aprova é a ficha da skill `fatonauta-pauta`.
+
 Entregar de 5 a 10 itens no total, misturando alta e busca. Se a busca do dia vier vazia, dizer isso e não completar com evergreen antigo.
 
 ## Arquivo

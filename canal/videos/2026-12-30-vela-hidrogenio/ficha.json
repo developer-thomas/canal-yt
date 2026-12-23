@@ -1,0 +1,41 @@
+{
+  "id": "",
+  "titulo": "Por que os tiros não incendiavam os dirigíveis de hidrogênio?",
+  "publicado": "",
+  "sistema": "novo",
+  "hipotese": "Abrir na guerra e explicar a ciência no meio terá porcentagem assistida acima da mediana dos vídeos antigos (65,8%).",
+  "exploratorio": false,
+  "tema": {
+    "nicho": "história / ciência",
+    "objeto_ao_alcance": "uma vela",
+    "crenca_comum": "hidrogênio explode com qualquer faísca",
+    "ja_feito_em_portugues": "há texto sobre as balas; não apareceu Short com a vela. Conferir no YouTube"
+  },
+  "estrutura": "guerra, vela no meio, volta à guerra",
+  "abertura": "cena",
+  "final": "fato",
+  "palavras": 140,
+  "duracao_s": 58.9,
+  "edicao": {
+    "planos": 20,
+    "planos_gerados": 9,
+    "primeiro_corte_s": 2.6,
+    "volume_lufs": -14.4
+  },
+  "musica": {
+    "origem": "Manus (Lyria)",
+    "db_abaixo_da_voz": 18
+  },
+  "voz": {
+    "nome": "Spuds Oxley - Grandpa",
+    "modelo": "eleven_v4",
+    "velocidade": 1.1
+  },
+  "nota_do_usuario": "pediu foco na guerra, com a ciência no meio",
+  "chamada_final": true,
+  "logo_no_final": true,
+  "voz": {
+    "nome": "Spuds Oxley - Grandpa",
+    "modelo": "eleven_v4"
+  }
+}

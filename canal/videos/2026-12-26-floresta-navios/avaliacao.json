@@ -1,0 +1,32 @@
+{
+  "a": {
+    "critico": [
+      "duas frases vazias no meio (cortadas)"
+    ],
+    "fatos": [
+      "\"agradeceu\" sem fonte (trocado)",
+      "poda com 1 fonte (cortada)",
+      "\"mais de um século\" como regra geral (limitado a esta floresta)"
+    ]
+  },
+  "b": {
+    "critico": [
+      "piso atrasava o final (cortado)"
+    ],
+    "fatos": [
+      "corte \"para virar barril\" sem fonte (trocado)",
+      "\"cem anos depois do último navio de carvalho\" com 1 fonte (trocado)",
+      "\"agradeceu\" e poda (ajustados)"
+    ]
+  },
+  "c": {
+    "critico": [
+      "recusa não aparecia (corrigido)",
+      "lista de piso e barril depois da resposta (cortada)",
+      "final com detalhe demais (encurtado)"
+    ],
+    "fatos": [
+      "\"agradeceu\", \"em Estocolmo\", \"século dezoito\" e poda (ajustados)"
+    ]
+  }
+}

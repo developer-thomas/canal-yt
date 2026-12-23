@@ -1,0 +1,17 @@
+{
+  "id": "",
+  "titulo": "",
+  "publicado": "",
+  "sistema": "novo",
+  "hipotese": "uma só, escrita antes de publicar",
+  "exploratorio": false,
+  "tema": { "nicho": "", "objeto_ao_alcance": "", "crenca_comum": "", "ja_feito_em_portugues": "" },
+  "estrutura": "",
+  "abertura": "afirmacao | pergunta | acao | fala | situacao",
+  "final": "informacao_forte | emenda",
+  "palavras": 0,
+  "duracao_s": 0,
+  "edicao": { "planos": 0, "planos_gerados": 0, "primeiro_corte_s": 0, "volume_lufs": 0 },
+  "voz": { "nome": "", "modelo": "" },
+  "nota_do_usuario": null
+}

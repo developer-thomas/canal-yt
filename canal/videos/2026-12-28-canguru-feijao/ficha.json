@@ -1,0 +1,36 @@
+{
+  "id": "",
+  "titulo": "Como um canguru do tamanho de um feijão chega à bolsa?",
+  "publicado": "",
+  "sistema": "novo",
+  "hipotese": "Um final que volta à escalada do começo terá porcentagem assistida acima da mediana dos vídeos antigos (65,8%).",
+  "exploratorio": false,
+  "tema": {
+    "nicho": "ciência / animais",
+    "objeto_ao_alcance": "um feijão na palma da mão",
+    "crenca_comum": "o filhote nasce dentro da bolsa",
+    "ja_feito_em_portugues": "não apareceu na busca; conferir no YouTube"
+  },
+  "estrutura": "3. Destino escondido",
+  "abertura": "afirmacao",
+  "final": "emenda",
+  "palavras": 140,
+  "duracao_s": 52.9,
+  "edicao": {
+    "planos": 12,
+    "planos_gerados": 8,
+    "primeiro_corte_s": 1.8,
+    "volume_lufs": -14.9
+  },
+  "musica": {
+    "origem": "Manus (Lyria)",
+    "db_abaixo_da_voz": 18
+  },
+  "voz": {
+    "nome": "Spuds Oxley - Grandpa",
+    "modelo": "eleven_v4"
+  },
+  "nota_do_usuario": null,
+  "chamada_final": true,
+  "logo_no_final": true
+}
